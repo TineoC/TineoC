@@ -57,8 +57,6 @@
 <a href="https://www.credly.com/badges/09e61199-29dd-423a-87e5-77e5494b47f0/public_url"><img src="https://images.credly.com/images/4c923ac7-3490-4198-8ee6-fa9d3eb99b0d/blob" alt="LFC102: Inclusive Open Source Community Orientation" title="LFC102: Inclusive Open Source Community Orientation" width="80" /></a>
 <a href="https://www.credly.com/badges/74674ab3-05a5-43b3-b9ac-7530bcbb19c0/public_url"><img src="https://images.credly.com/images/9ab9c5b1-6967-4448-b13d-e3aa07c4c141/image.png" alt="Champion - KCD New York 2024" title="Champion - KCD New York 2024" width="80" /></a>
 <a href="https://www.credly.com/badges/6b0a9b83-5b4c-46ae-a48b-7fac93faa215/public_url"><img src="https://images.credly.com/images/cc8adc83-1dc6-4d57-8e20-22171247e052/blob" alt="CKAD: Certified Kubernetes Application Developer" title="CKAD: Certified Kubernetes Application Developer" width="80" /></a>
-<a href="https://www.credly.com/badges/9f2a20e5-af9d-40c2-80c5-523cf5b4bc48/public_url"><img src="https://images.credly.com/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" alt="AWS Certified Solutions Architect – Associate" title="AWS Certified Solutions Architect – Associate" width="80" /></a>
-<a href="https://www.credly.com/badges/1b09d4bc-565f-4312-9552-0c2580cd528b/public_url"><img src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner" title="AWS Certified Cloud Practitioner" width="80" /></a>
 <!-- credly:end -->
 </p>
 
